@@ -15,7 +15,7 @@
 
 **Naditu** builds zero-copy **Enterprise AI Ontology** and **Model Context Protocol (MCP)** governance software that connects live ERP, CRM, and manufacturing (MES) databases to AI assistants — enforcing typed domain objects, deterministic semantic joins, caller-scoped RBAC, and human-gated write approvals inside your own infrastructure boundary.
 
-We also maintain **[Ontoloji.org](https://ontoloji.org/en)** — the open, bilingual (English & Turkish) **CC BY 4.0 Enterprise AI Ontology Reference** documenting 20 `DefinedTerm` specifications, SQL chasm-trap prevention patterns, and 26 ERP/CRM/MES/MCP architecture guides.
+We also maintain **[Ontoloji.org](https://ontoloji.org/en)** — the open, bilingual (English & Turkish) **CC BY 4.0 Enterprise AI Ontology Reference** documenting 20 `DefinedTerm` specifications, SQL chasm-trap prevention patterns, and 32 ERP/CRM/MES/MCP architecture guides.
 
 ---
 
@@ -39,4 +39,4 @@ claude mcp add --transport http ontoloji https://ontoloji.org/mcp
 - **[ERP, CRM & MES Connector Topologies](https://naditu.com/connectors)** — Reference patterns across `SAP S/4HANA`, `Oracle NetSuite`, `Microsoft Dynamics 365`, `Logo Tiger`, `Netsis`, `Mikro`, `PostgreSQL`, and `MSSQL`.
 - **[MCP Tools & Policy Inspector](https://naditu.com/docs/mcp-tools)** — Interactive specification of read-only query compilation, caller RBAC, PII masking, and two-phase action approvals.
 - **[Security & Zero-Copy Data Boundary](https://naditu.com/security)** — On-premises & VPC deployment guarantees.
-- **[Ontoloji.org Bilingual Corpus (EN / TR)](https://ontoloji.org/en)** — Open CC BY 4.0 glossary and 26 engineering guides.
+- **[Ontoloji.org Bilingual Corpus (EN / TR)](https://ontoloji.org/en)** — Open CC BY 4.0 glossary and 32 engineering guides.
