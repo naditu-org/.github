@@ -15,7 +15,7 @@
 
 **Naditu** builds zero-copy **Enterprise AI Ontology** and **Model Context Protocol (MCP)** governance software that connects live ERP, CRM, and manufacturing (MES) databases to AI assistants — enforcing typed domain objects, deterministic semantic joins, caller-scoped RBAC, and human-gated write approvals inside your own infrastructure boundary.
 
-We also maintain **[Ontoloji.org](https://ontoloji.org/en)** — the open, bilingual (English & Turkish) **CC BY 4.0 Enterprise AI Ontology Reference** documenting 23 `DefinedTerm` specifications, SQL chasm-trap prevention patterns, and 33 ERP/CRM/MES/MCP architecture guides.
+We also maintain **[Ontoloji.org](https://ontoloji.org/en)** — the open, bilingual (English & Turkish) **CC BY 4.0 Enterprise AI Ontology Reference** documenting 23 `DefinedTerm` specifications, SQL chasm-trap prevention patterns, and 35 ERP/CRM/MES/MCP architecture guides.
 
 ---
 
@@ -23,7 +23,7 @@ We also maintain **[Ontoloji.org](https://ontoloji.org/en)** — the open, bilin
 
 | Project | Transport | Registry / Verification | Description |
 | :--- | :--- | :--- | :--- |
-| **[`naditu-org/ontoloji-mcp`](https://github.com/naditu-org/ontoloji-mcp)** | `stdio` · `Streamable HTTP` · `Docker` | [`org.ontoloji/ontology-reference`](https://registry.modelcontextprotocol.io/v0/servers?search=ontoloji) · [Glama Grade A](https://glama.ai/mcp/connectors/org.ontoloji/ontology-reference) | Zero-dependency MCP server exposing all 4 search/catalog tools and 6 bilingual `ontoloji://` Markdown corpora. |
+| **[`naditu-org/ontology-mcp`](https://github.com/naditu-org/ontology-mcp)** | `stdio` · `Streamable HTTP` · `Docker` | [`org.ontoloji/ontology-reference`](https://registry.modelcontextprotocol.io/v0/servers?search=ontoloji) · [Glama Grade A](https://glama.ai/mcp/connectors/org.ontoloji/ontology-reference) | Zero-dependency MCP server exposing all 4 search/catalog tools and 6 bilingual `ontoloji://` Markdown corpora. |
 
 #### Connect in One Command (`Claude Code`)
 
@@ -39,4 +39,4 @@ claude mcp add --transport http ontoloji https://ontoloji.org/mcp
 - **[ERP, CRM & MES Connector Topologies](https://naditu.com/connectors)** — Reference patterns across `SAP S/4HANA`, `Oracle NetSuite`, `Microsoft Dynamics 365`, `Logo Tiger`, `Netsis`, `Mikro`, `PostgreSQL`, and `MSSQL`.
 - **[MCP Tools & Policy Inspector](https://naditu.com/docs/mcp-tools)** — Interactive specification of read-only query compilation, caller RBAC, PII masking, and two-phase action approvals.
 - **[Security & Zero-Copy Data Boundary](https://naditu.com/security)** — On-premises & VPC deployment guarantees.
-- **[Ontoloji.org Bilingual Corpus (EN / TR)](https://ontoloji.org/en)** — Open CC BY 4.0 23-term glossary and 33 engineering guides.
+- **[Ontoloji.org Bilingual Corpus (EN / TR)](https://ontoloji.org/en)** — Open CC BY 4.0 23-term glossary and 35 engineering guides.
